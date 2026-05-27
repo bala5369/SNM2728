@@ -7,7 +7,7 @@ from stoken import endata,dndata
 from mysql.connector import (connection)
 import flask_excel as excel
 import re
-mydb=connection.MySQLConnection(user='root',host='localhost',password='vardhan@1',database='snm27db')
+mydb=connection.MySQLConnection(user='flaskuser',host='localhost',password='password',database='flaskdb')
 app=Flask(__name__)
 app.secret_key='Bala'
 excel.init_excel(app)
@@ -516,4 +516,4 @@ def search():
         return redirect(url_for('dashboard'))
 
 if __name__=='__main__':
-    app.run(debug=True,use_reloader=True)
+    app.run()
